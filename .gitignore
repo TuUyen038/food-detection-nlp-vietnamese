@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Hugging Face dataset cache
+dataset/train/
+dataset/validation/
+
+# Model checkpoints / weights
+ner_cooking_model/
+*.bin
+*.pt
+*.h5
+
+# Logs / temp
+*.log
+.DS_Store
